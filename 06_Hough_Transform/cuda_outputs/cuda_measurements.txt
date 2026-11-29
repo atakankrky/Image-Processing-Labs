@@ -1,0 +1,11 @@
+GPU: Tesla T4
+Edge pixels: 3471
+CPU voting median (ms): 2.042674
+CUDA kernel median (ms): 0.094016
+CUDA voting + transfers median (ms): 0.347330
+Speedup including transfers: 5.881076
+Accumulator different cells: 0
+Max cell difference: 0
+Total votes: 624780 / expected 624780
+Accumulator equality: PASS
+Detected lines: 4

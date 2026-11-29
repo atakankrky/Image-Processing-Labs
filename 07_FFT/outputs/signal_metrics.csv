@@ -1,0 +1,7 @@
+case,MAE
+noisy,1.7741
+gaussian,1.60412
+median,2.1283
+threshold_50,0.127682
+threshold_30,0.0307119
+threshold_sum,0.125331
