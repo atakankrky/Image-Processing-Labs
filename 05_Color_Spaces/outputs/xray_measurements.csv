@@ -1,0 +1,6 @@
+file,width,height,original_vs_palette_MAE,original_vs_gray_BGR_MAE
+1_image_0_1000.jpg,789,478,69.437,22.3099
+2_image_0_1054.jpg,151,429,70.0784,17.1066
+3_image_0_1062.jpg,61,263,69.4874,23.0635
+4_image_0_1071.jpg,149,266,72.4978,13.3094
+5_image_0_1072.jpg,581,478,59.7702,28.9009
