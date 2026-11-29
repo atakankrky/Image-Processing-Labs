@@ -1,0 +1,7 @@
+Input low contrast min/max: 60 / 188
+Histogram sum: 262144 (expected 262144)
+CLAHE manual vs OpenCV MAE: 0.00551605
+Median manual vs OpenCV MAE: 0
+Gaussian noise MAE before/after mean: 13.9459 / 7.37406
+Salt-pepper MAE before/after median: 10.2458 / 4.89047
+Single vs four thread MAE (stretch/equalize/CLAHE/mean/median): 0 / 0 / 0 / 0 / 0

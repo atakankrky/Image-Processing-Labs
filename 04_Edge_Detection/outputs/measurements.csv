@@ -1,0 +1,10 @@
+method,median_ms,edge_pixels,synthetic_precision_tol2,synthetic_recall_tol2,synthetic_f1_tol2
+prewitt_raw,12.5849,34441,0.684823,1,0.812932
+prewitt_gaussian,26.4547,19948,0.999216,1,0.999608
+sobel_raw,12.7103,36103,0.560052,1,0.717991
+sobel_gaussian,26.2911,20007,0.999608,1,0.999804
+laplacian_raw,30.305,106800,0.0480197,1,0.091639
+laplacian_gaussian,32.8633,15496,0.708333,1,0.829268
+log_7x7,39.1476,52647,0.0292703,1,0.0568758
+canny_opencv,1.87884,10483,1,1,1
+canny_manual,41.4043,10410,1,1,1

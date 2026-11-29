@@ -1,0 +1,14 @@
+Image: 512 x 512
+Median of 11 runs; four-thread timing includes thread creation/join; excludes file I/O.
+Brightness 1 thread (ms): 0.787664
+Brightness 4 threads (ms): 0.523439
+Brightness speedup: 1.504787
+Histogram 1 thread (ms): 0.509428
+Histogram 4 threads (ms): 0.362466
+Histogram speedup: 1.405450
+Brightness equality: PASS
+Histogram equality: PASS
+Histogram pixel count: 262144
+Mean (0.75*I): 96.792721
+Mean (0.75*I+20): 116.792721
+Mean absolute difference: 20.000000

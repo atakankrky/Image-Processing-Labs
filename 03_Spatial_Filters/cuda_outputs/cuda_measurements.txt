@@ -1,0 +1,10 @@
+GPU: Tesla T4
+Min/max: 60 / 188
+Histogram equality: PASS
+CDF equality: PASS
+stretch CPU/GPU MAE: 0.000000
+equalize CPU/GPU MAE: 0.000000
+clahe CPU/GPU MAE: 0.000000
+mean3 CPU/GPU MAE: 0.000000
+median5 CPU/GPU MAE: 0.000000
+All CPU/GPU comparisons: PASS
