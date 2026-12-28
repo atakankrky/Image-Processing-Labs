@@ -1,0 +1,13 @@
+OpenCV 4.6.0 | ROI: 4 | 128 x 128 | CV_32F
+RGB 512 + LBP 256 + HOG 8100 = 8868
+Ek gri histogram: 16 (ayri)
+
+A - B   0.939190
+A - C   0.936748
+A - D   0.970565
+B - C   1.009279
+B - D   0.936427
+C - D   0.978860
+
+En yakin cift: B - D (0.936427)
+Histogram, boyut, simetri ve OpenCV uzaklik kontrolleri: PASS

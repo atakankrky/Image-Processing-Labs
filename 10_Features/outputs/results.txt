@@ -1,0 +1,8 @@
+OpenCV 4.6.0 | Image: 600 x 400
+Local histogram (5x5, 8 bins): PASS | pixels checked: 240000
+Local output counts (0,32,...,224): 39607 20713 51280 54129 37410 19277 8071 9513 
+LBP histogram sum: 240000 | distinct codes: 256
+HOG: 75 x 50 cells | 3626 blocks x 36 = 130536 values
+SIFT: 632 keypoints | 128 floats per descriptor
+ORB: 500 keypoints | 32 bytes per descriptor
+LBP, HOG and descriptor checks: PASS

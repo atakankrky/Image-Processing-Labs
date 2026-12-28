@@ -1,0 +1,8 @@
+﻿video,sablon,esik,kare_sayisi,sayim,tepe,referans,hedef,kare_pul,somun,diger,kacan,fark,kacan_kareler
+konveyor_kolay,konveyor,0.8,600,19,0.9981,19,19,0,0,0,0,0,
+konveyor_zor,konveyor,0.5,600,21,0.97976,14,14,4,3,0,0,7,
+konveyor_zor,konveyor,0.6,600,18,0.97976,14,14,4,0,0,0,4,
+konveyor_zor,konveyor,0.7,600,18,0.97976,14,14,4,0,0,0,4,
+konveyor_zor,konveyor,0.8,600,14,0.97976,14,14,0,0,0,0,0,
+konveyor_zor,konveyor,0.9,600,10,0.97976,14,10,0,0,0,4,-4,209 261 396 482
+konveyor_zor,fikstur,0.8,600,0,0.74482,14,0,0,0,0,14,-14,113 125 164 192 209 242 261 292 364 396 412 443 482 573

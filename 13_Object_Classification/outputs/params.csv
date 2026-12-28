@@ -1,0 +1,11 @@
+stage,model,C,gamma
+selection,SVM_linear,10,1
+selection,SVM_RBF,10,1
+all,SVM_linear,10,1
+all,SVM_RBF,10,1
+color,SVM_linear,10,1
+color,SVM_RBF,10,1
+lbp,SVM_linear,10,1
+lbp,SVM_RBF,10,10
+hog,SVM_linear,10,1
+hog,SVM_RBF,10,1

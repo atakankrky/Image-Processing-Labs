@@ -1,0 +1,10 @@
+model,correct,n
+SVM_linear,64,69
+SVM_RBF,61,69
+RTrees,63,69
+Manual_1,47,69
+Manual_3,47,69
+Manual_5,47,69
+OpenCV_1,47,69
+OpenCV_3,47,69
+OpenCV_5,47,69
